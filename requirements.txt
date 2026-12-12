@@ -1,0 +1,5 @@
+pypdf>=4.0
+beautifulsoup4>=4.12
+chromadb>=0.5
+sentence-transformers>=2.7
+pytest>=8.0
